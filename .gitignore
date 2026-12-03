@@ -87,3 +87,8 @@ leyou-user/leyou-user-interface/target/
 leyou-user/leyou-user-service/src/test/
 leyou-user/leyou-user-service/target/
 leyou-manage-web/node_modules/
+
+# 讲义与图片仅保留本地，不纳入版本控制
+/docs/*
+!/docs/index.html
+!/docs/.nojekyll
